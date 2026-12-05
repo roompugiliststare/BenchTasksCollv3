@@ -1,0 +1,1 @@
+# Agent: wishlist-manager
